@@ -228,4 +228,4 @@ Este proyecto se distribuye únicamente para uso personal.
 Se permite usar, modificar y adaptar el código para proyectos personales o de aprendizaje.  
 No está permitido el uso comercial, la redistribución ni la inclusión de este software en productos o servicios de pago sin permiso explícito del autor.
 
-© 2026 Levit_IA
+Levit_IA
